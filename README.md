@@ -23,6 +23,14 @@ sh install.sh
 
 On Ubuntu 24.04 the installer asks for your password once, to allow the app's sandbox. Asterelle is installed in `~/.local/share/asterelle-app` with a menu entry. To remove it, run `sh ~/.local/share/asterelle-app/uninstall.sh`. Your research data is kept.
 
+### Android (8.0 or newer)
+
+1. Download `Asterelle-Android.apk` on the phone.
+2. Open it and allow installs from this source when Android asks.
+3. Connect the phone to your computer's Asterelle from the app.
+
+A newer phone app is installed the same way, over the old one; your settings are kept.
+
 ## Updates
 
 The app checks this page for new versions and asks before it updates. `SHA256SUMS` lists the checksum of every file in a release.
