@@ -29,8 +29,15 @@ On Ubuntu 24.04 the installer asks for your password once, to allow the app's sa
 2. Open it and allow installs from this source when Android asks.
 3. Connect the phone to your computer's Asterelle from the app.
 
-A newer phone app is installed the same way, over the old one; your settings are kept.
+From version 0.0.254 on, the phone app finds new versions itself: Settings › App update. On Android 7.0 and 7.1.0, install a newer app the same way as the first one. Your settings are kept.
 
 ## Updates
 
-The app checks this page for new versions and asks before it updates. `SHA256SUMS` lists the checksum of every file in a release.
+Every app checks this page for new versions and asks before it updates.
+
+Coming from 0.0.253 or older:
+
+- **Computer:** these versions do not find updates while they are connected to a remote computer. Disconnect once, then choose Settings › Check for updates.
+- **Phone:** install `Asterelle-Android.apk` from the latest release once by hand.
+
+`SHA256SUMS` lists the checksum of every file in a release.
