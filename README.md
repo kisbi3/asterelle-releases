@@ -1,5 +1,7 @@
 # Asterelle
 
+**[한국어 시작 안내](README.ko.md)**: 설치부터 첫 연구까지 그림과 함께 설명합니다.
+
 Asterelle is a desktop app for running research with AI assistants on your own computer.
 
 ## Download
@@ -27,13 +29,15 @@ On Ubuntu 24.04 the installer asks for your password once, to allow the app's sa
 
 1. Download `Asterelle-Android.apk` on the phone.
 2. Open it and allow installs from this source when Android asks.
-3. Connect the phone to your computer's Asterelle from the app.
+3. On the computer, open Settings › Connections, choose "Connect a phone" in this computer's menu and create a QR. Scan it with "Connect with QR" in the phone app. Both must be on the same Wi-Fi or in the same Tailscale network (Asterelle 0.0.258 or newer on the computer).
 
 From version 0.0.254 on, the phone app finds new versions itself: Settings › App update. On Android 7.0 and 7.1.0, install a newer app the same way as the first one. Your settings are kept.
 
 ## Updates
 
 Every app checks this page for new versions and asks before it updates.
+
+From version 0.0.257 on, the computer app downloads only what changed, usually under 20 MB.
 
 Coming from 0.0.253 or older:
 
