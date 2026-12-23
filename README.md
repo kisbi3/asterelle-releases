@@ -4,9 +4,17 @@
 
 Asterelle is a desktop app for running research with AI assistants on your own computer.
 
-## Download
+## 다운로드 · Download
 
-Get the latest version from [Releases](https://github.com/kisbi3/asterelle-releases/releases/latest).
+내 기기에 맞는 파일 **하나만** 받으세요. 이름을 누르면 최신 버전을 바로 받습니다. (You need only one file. Each link downloads the latest version.)
+
+| 내 기기 · Device | 받을 파일 · File |
+|---|---|
+| Windows 10 / 11 (64-bit) | [**Asterelle-Setup.exe**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Setup.exe) |
+| Linux (Ubuntu 22.04+, x64) | [**Asterelle-linux-x64.tar.gz**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-linux-x64.tar.gz) |
+| Android 7.0+ | [**Asterelle-Android.apk**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Android.apk) |
+
+[Releases](https://github.com/kisbi3/asterelle-releases/releases/latest)에 있는 다른 파일은 앱이 업데이트할 때 스스로 받는 것이니 받지 않아도 됩니다. (The app downloads the other files in Releases by itself when it updates.)
 
 ### Windows 10 / 11 (64-bit)
 

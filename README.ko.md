@@ -12,7 +12,15 @@ Asterelle은 내 컴퓨터에서 AI에게 연구를 맡기고, 대화와 그림�
 
 ## 1. 설치하기
 
-[최신 버전](https://github.com/kisbi3/asterelle-releases/releases/latest)의 **Assets**에서 내 기기에 맞는 파일 하나만 받습니다.
+내 기기에 맞는 파일 **하나만** 받습니다. 이름을 누르면 최신 버전을 바로 받습니다.
+
+| 내 기기 | 받을 파일 |
+|---|---|
+| Windows 10·11 (64비트) | [**Asterelle-Setup.exe**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Setup.exe) |
+| Linux (Ubuntu 22.04 이상, 64비트) | [**Asterelle-linux-x64.tar.gz**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-linux-x64.tar.gz) |
+| Android 7.0 이상 | [**Asterelle-Android.apk**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Android.apk) |
+
+[Releases](https://github.com/kisbi3/asterelle-releases/releases/latest) 페이지의 다른 파일은 앱이 업데이트할 때 스스로 받는 것이니 받지 않아도 됩니다.
 
 ### Windows
 
