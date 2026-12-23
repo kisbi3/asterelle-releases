@@ -1,5 +1,19 @@
 # Asterelle 시작하기
 
+> **아이폰·아이패드에서 웹앱으로 쓰려면 (0.0.264부터)**
+>
+> 앱을 설치하지 않고 Safari나 Chrome에서 바로 엽니다. 연구가 있는 컴퓨터는 Linux여야 하고, 컴퓨터와 휴대폰이 같은 [Tailscale](https://tailscale.com/download)에 있어야 합니다.
+>
+> 1. **HTTPS 켜기 (Tailscale 네트워크마다 한 번):** [Tailscale 관리 화면의 DNS](https://login.tailscale.com/admin/dns)에서 맨 아래의 **Enable HTTPS**를 누릅니다. 컴퓨터 이름이 공개 인증서 기록에 남지만, 내 Tailscale 밖에서는 접속할 수 없습니다.
+> 2. **주소 열기 (컴퓨터마다 한 번):** 컴퓨터 앱에서 **설정 → 연결 → 컴퓨터의 메뉴(⋯) → 휴대폰에 연결하기 → 웹앱**을 고르고 **터미널 열기**를 누릅니다. Enter를 누르고 컴퓨터 로그인 암호를 넣으면 됩니다. SSH로 연결한 서버에서 직접 실행하려면 명령은 이것입니다.
+>
+>    ```sh
+>    sudo tailscale serve --bg --https=43140 "unix:$HOME/.local/share/asterelle-research-host/browser.sock"
+>    ```
+>
+>    앱을 설치한 Linux 컴퓨터에서 바로 연구한다면 폴더가 다르니, 창에 나오는 명령을 쓰세요.
+> 3. **QR 찍기:** 같은 창에 나온 QR을 휴대폰 카메라로 찍습니다. 다음부터는 이것만 하면 됩니다.
+
 Asterelle은 내 컴퓨터에서 AI에게 연구를 맡기고, 대화와 그림과 결론을 연구별로 모아 두는 앱입니다. 질문을 하면 연구 책임 AI가 일을 나눠 맡기고 검토 AI가 결론을 확인하며, 결론을 받아들일지는 내가 정합니다.
 
 **준비할 것**
