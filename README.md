@@ -11,6 +11,8 @@ Asterelle is a desktop app for running research with AI assistants on your own c
 | 내 기기 · Device | 받을 파일 · File |
 |---|---|
 | Windows 10 / 11 (64-bit) | [**Asterelle-Setup.exe**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Setup.exe) |
+| Mac, Apple chip (M1 or newer), macOS 12+ | [**Asterelle-macOS-arm64.zip**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-macOS-arm64.zip) |
+| Mac, Intel, macOS 12+ | [**Asterelle-macOS-x64.zip**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-macOS-x64.zip) |
 | Linux (Ubuntu 22.04+, x64) | [**Asterelle-linux-x64.tar.gz**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-linux-x64.tar.gz) |
 | Android 7.0+ | [**Asterelle-Android.apk**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Android.apk) |
 
@@ -23,6 +25,18 @@ Asterelle is a desktop app for running research with AI assistants on your own c
 3. The app is not code-signed yet, so Windows SmartScreen may warn you. Choose "More info" and then "Run anyway".
 
 To remove it, use Settings › Apps › Installed apps › Asterelle › Uninstall. Your research data is kept.
+
+### macOS (12 or newer)
+
+Which one is my Mac? Open the Apple menu › About This Mac. "Chip: Apple M…" needs `arm64`, "Processor: Intel" needs `x64`.
+
+1. Download the zip and open it. Move `Asterelle.app` to the Applications folder.
+2. Open Asterelle. Apple has not checked this app, so macOS says it was not opened. Click "Done", not "Move to Trash".
+3. Open System Settings › Privacy & Security, scroll to "Security" and click "Open Anyway" next to Asterelle. Enter your Mac password. From then on it opens normally.
+
+The Mac app is new. It was tried on an Intel Mac; the version for Apple chips has not been tried on a real Mac yet. Please tell us if it does not open.
+
+To remove it, restart the Mac and move Asterelle to the Trash without opening it. Your research data is kept (`Asterelle` in your home folder and `~/Library/Application Support/Asterelle`).
 
 ### Linux (Ubuntu 22.04 or newer, x64)
 
@@ -37,7 +51,7 @@ On Ubuntu 24.04 the installer asks for your password once, to allow the app's sa
 
 1. Download `Asterelle-Android.apk` on the phone.
 2. Open it and allow installs from this source when Android asks.
-3. On the computer, open Settings › Connections, choose "Connect a phone" in this computer's menu and create a QR. Scan it with "Connect with QR" in the phone app. Both must be on the same Wi-Fi or in the same Tailscale network (Asterelle 0.0.258 or newer on the computer).
+3. On the computer, open Settings › Connections, choose "Connect a phone" in this computer's menu. Scan the QR with "Connect with QR" in the phone app. Both must be on the same Wi-Fi or in the same Tailscale network (Asterelle 0.0.258 or newer on the computer).
 
 From version 0.0.254 on, the phone app finds new versions itself: Settings › App update. On Android 7.0 and 7.1.0, install a newer app the same way as the first one. Your settings are kept.
 

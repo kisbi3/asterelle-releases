@@ -4,11 +4,11 @@ Asterelle은 내 컴퓨터에서 AI에게 연구를 맡기고, 대화와 그림�
 
 **준비할 것**
 
-- Windows 10·11 또는 Ubuntu 22.04 이상인 64비트 컴퓨터, 빈 공간 3 GB 정도
+- Windows 10·11, macOS 12 이상, Ubuntu 22.04 이상 가운데 하나인 64비트 컴퓨터, 빈 공간 3 GB 정도
 - ChatGPT나 Claude 구독, 또는 Antigravity에 쓸 Google 계정 하나
 - [Git](https://git-scm.com/downloads): 설치해 두면 연구 파일이 바뀐 기록이 남습니다. Windows의 Claude는 명령을 실행할 때도 씁니다.
 
-아래 1~3번만 따라 하면 첫 질문을 보낼 수 있습니다. 이 안내는 0.0.258을 기준으로 썼고, 화면 속 연구와 AI 계정은 설명을 위해 만든 예시입니다.
+아래 1~3번만 따라 하면 첫 질문을 보낼 수 있습니다. 이 안내는 0.0.261을 기준으로 썼고, 화면 속 연구와 AI 계정은 설명을 위해 만든 예시입니다.
 
 ## 1. 설치하기
 
@@ -17,6 +17,8 @@ Asterelle은 내 컴퓨터에서 AI에게 연구를 맡기고, 대화와 그림�
 | 내 기기 | 받을 파일 |
 |---|---|
 | Windows 10·11 (64비트) | [**Asterelle-Setup.exe**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Setup.exe) |
+| Mac, 애플 칩 (M1 이후), macOS 12 이상 | [**Asterelle-macOS-arm64.zip**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-macOS-arm64.zip) |
+| Mac, 인텔, macOS 12 이상 | [**Asterelle-macOS-x64.zip**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-macOS-x64.zip) |
 | Linux (Ubuntu 22.04 이상, 64비트) | [**Asterelle-linux-x64.tar.gz**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-linux-x64.tar.gz) |
 | Android 7.0 이상 | [**Asterelle-Android.apk**](https://github.com/kisbi3/asterelle-releases/releases/latest/download/Asterelle-Android.apk) |
 
@@ -28,6 +30,16 @@ Asterelle은 내 컴퓨터에서 AI에게 연구를 맡기고, 대화와 그림�
 2. ‘Windows의 PC 보호’ 창이 뜨면 **추가 정보 → 실행**을 누릅니다. 아직 서명하지 않은 앱이라 나오는 경고입니다.
 3. 관리자 확인 창에서 **예**를 누릅니다.
 4. ‘설치했습니다’ 창이 나오면 시작 메뉴나 바탕 화면에서 **Asterelle**을 엽니다.
+
+### Mac
+
+내 Mac이 어느 쪽인지는 화면 왼쪽 위 사과 메뉴 → **이 Mac에 관하여**에서 봅니다. ‘칩’에 Apple M…이라고 나오면 애플 칩용, ‘프로세서’에 Intel이라고 나오면 인텔용을 받습니다.
+
+1. 받은 zip 파일을 열고, 나온 `Asterelle.app`을 **응용 프로그램** 폴더로 옮깁니다.
+2. Asterelle을 엽니다. Apple의 확인을 받지 않은 앱이라 처음에는 열리지 않는다는 안내가 나옵니다. **완료**를 누릅니다. ‘휴지통으로 이동’은 누르지 마세요.
+3. **시스템 설정 → 개인정보 보호 및 보안**을 열고, 아래쪽 ‘보안’에서 Asterelle 옆의 **그래도 열기**를 누릅니다. Mac 암호를 입력하면 열리고, 다음부터는 그냥 열립니다.
+
+Mac용 앱은 이번에 처음 나왔습니다. 인텔 Mac에서는 시험해 봤지만 애플 칩 Mac에서는 아직 시험하지 못했습니다. 열리지 않으면 알려 주세요.
 
 ### Linux (Ubuntu)
 
@@ -100,7 +112,7 @@ Antigravity는 Google이, Windows의 Claude는 Anthropic이 만든 설치 명령
 **휴대폰.** 휴대폰과 컴퓨터가 같은 Wi-Fi나 같은 Tailscale에 있어야 합니다.
 
 1. 컴퓨터 앱에서 **설정 → 연결 → 이 컴퓨터의 메뉴(⋯) → 휴대폰에 연결하기**를 엽니다.
-2. **연결할 주소**를 고르고 QR을 만듭니다. Windows에서는 방화벽을 허용할지 한 번 묻습니다. Mac에서 들어오는 연결을 허용할지 물으면 허용합니다.
+2. QR이 나옵니다. 연결할 주소는 휴대폰이 알아서 고릅니다. Windows에서는 방화벽을 허용할지 한 번 묻습니다. Mac에서 들어오는 연결을 허용할지 물으면 허용합니다.
 3. 휴대폰 앱에서 **QR로 연결**을 눌러 찍습니다. QR은 쓰기 전까지 누구든 찍으면 연결되니 다른 사람에게 보이지 마세요.
 
 휴대폰을 잃어버렸거나 더 쓰지 않으면 같은 창에서 **휴대폰 연결 끄기**를 누르거나, 컴퓨터의 기기 목록에서 그 휴대폰을 제거합니다. 이렇게 연결한 휴대폰에서는 터미널을 열 수 없습니다.
@@ -115,12 +127,13 @@ Antigravity는 Google이, Windows의 Claude는 Anthropic이 만든 설치 명령
 
 ## 9. 파일 위치와 제거
 
-| 내용 | Windows | Linux |
-|---|---|---|
-| 연구 파일 | `%USERPROFILE%\Asterelle\research` | `~/Asterelle/research` |
-| 대화와 설정 | `%USERPROFILE%\.asterelle` | `~/.config/Asterelle` |
+| 내용 | Windows | Mac | Linux |
+|---|---|---|---|
+| 연구 파일 | `%USERPROFILE%\Asterelle\research` | `~/Asterelle/research` | `~/Asterelle/research` |
+| 대화와 설정 | `%USERPROFILE%\.asterelle` | `~/Library/Application Support/Asterelle` | `~/.config/Asterelle` |
 
 - **Windows에서 제거:** 작업 표시줄 오른쪽의 Asterelle 아이콘을 오른쪽 버튼으로 눌러 **종료**한 뒤, Windows 설정의 앱 목록에서 Asterelle을 제거합니다.
+- **Mac에서 제거:** Mac을 다시 시작하고, Asterelle을 열지 않은 채 **응용 프로그램** 폴더의 Asterelle을 휴지통으로 옮깁니다.
 - **Linux에서 제거:** 컴퓨터를 다시 시작하고, 앱을 열지 않은 채 터미널에서 `sh ~/.local/share/asterelle-app/uninstall.sh`를 실행합니다.
 
 앱을 제거해도 위 표의 자료는 남습니다. 앱 안에서 연구를 삭제하면 휴지통으로 옮겨지고 30일 뒤 완전히 지워집니다. 그전에는 되살릴 수 있습니다. 대화를 지우면 되돌릴 수 없습니다.
@@ -135,17 +148,17 @@ Antigravity는 Google이, Windows의 Claude는 Anthropic이 만든 설치 명령
 
 그래도 안 되면 앱을 알려 준 사람에게 **운영체제, 앱 버전, 문제가 난 시각, 화면에 나온 문구**와 아래 기록 파일의 관련 부분을 보내 주세요.
 
-| 기록 | Windows | Linux |
-|---|---|---|
-| 앱 시작 `startup.log`, 연구 실행 `local-host.log` | `%USERPROFILE%\.asterelle\Host\logs` | `~/.config/Asterelle/logs` |
-| 업데이트 `update.log` | `%USERPROFILE%\.asterelle\logs` | `~/.asterelle/logs` |
+| 기록 | Windows | Mac | Linux |
+|---|---|---|---|
+| 앱 시작 `startup.log`, 연구 실행 `local-host.log` | `%USERPROFILE%\.asterelle\Host\logs` | `~/Library/Application Support/Asterelle/logs` | `~/.config/Asterelle/logs` |
+| 업데이트 `update.log` | `%USERPROFILE%\.asterelle\logs` | `~/.asterelle/logs` | `~/.asterelle/logs` |
 
 보내기 전에 **이름, 이메일, 컴퓨터 이름과 주소, 폴더 경로, 연구 내용, 로그인 코드와 키**를 지우거나 가리세요.
 
 ## 11. 알려진 한계
 
-- 설치 파일에 아직 서명이 없어 Windows가 경고합니다.
-- Mac용 앱은 아직 없습니다.
+- 설치 파일에 아직 서명이 없어 Windows와 Mac이 처음에 경고합니다.
+- Mac용 앱은 애플 칩 Mac에서 아직 시험하지 못했고, 앱 안에서 GitHub에 로그인할 수 없습니다.
 - Windows 컴퓨터에는 SSH로 연구 실행 서비스를 설치할 수 없습니다. 앱을 직접 설치하세요.
 - Linux에서는 홈 폴더 이름에 한글이나 띄어쓰기가 있으면 설치되지 않습니다.
 - 논문 원고(LaTeX)를 PDF로 만들려면 앱이 묻는 대로 LaTeX를 한 번 설치해야 합니다.
