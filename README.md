@@ -1,24 +1,10 @@
 # Asterelle
 
-> **휴대폰·태블릿의 브라우저로 열기 · Open it in the browser of a phone or tablet (0.0.265+)**
->
-> 앱 설치 없이 Safari나 Chrome에서 엽니다. 아이폰, 아이패드, 안드로이드 모두 됩니다. 연구가 있는 컴퓨터와 휴대폰이 같은 Tailscale에 있어야 합니다. (No app to install; works on iPhone, iPad and Android. The computer with the research and the phone must be in the same Tailscale network.)
->
-> 1. **HTTPS 켜기, 한 번만.** [Tailscale 관리 화면의 DNS](https://login.tailscale.com/admin/dns)에서 맨 아래의 **Enable HTTPS**를 누릅니다. (Once per Tailscale network: press **Enable HTTPS** at the bottom of its DNS page. The computer's name then appears in the public certificate log; it still cannot be reached from outside your Tailscale.)
-> 2. **연결 창 열기.** 컴퓨터 앱의 **설정 → 연결**에서 컴퓨터 옆의 **휴대폰 아이콘 → 브라우저로 열기**를 누릅니다. (Settings › Connections › the phone icon beside the computer › Open in a browser.)
->
->    **Linux는 처음 한 번만** 명령이 필요합니다. **터미널 열기**를 누르고 Enter와 컴퓨터 암호를 넣으세요. (On Linux a command has to run once: Open the terminal, then Enter and the computer's password. Windows and Mac need none.) 직접 실행할 때의 명령 (the command, if you run it yourself):
->
->    ```sh
->    sudo tailscale serve --bg --https=43140 "unix:$HOME/.local/share/asterelle-research-host/browser.sock"
->    ```
->
->    창에 나오는 명령이 이것과 다르면 그 명령을 쓰세요. (If the app shows a different command, use that one.)
-> 3. **QR 찍기.** 창의 QR을 휴대폰 카메라로 찍습니다. (Scan the QR in the window with the phone's camera.)
-
 **[한국어 시작 안내](README.ko.md)**: 설치부터 첫 연구까지 그림과 함께 설명합니다.
 
-Asterelle is a desktop app for running research with AI assistants on your own computer.
+Asterelle is a desktop app for running research with AI on your own computer. You ask a question; a lead AI divides the work among researchers, a reviewer checks each conclusion against its files, and you have the last word on every conclusion.
+
+[Download](#다운로드--download) · [Your first research](#your-first-research) · [Bring in research you already have](#bring-in-research-you-already-have) · [Phone and tablet](#phone-and-tablet)
 
 ## 다운로드 · Download
 
@@ -50,7 +36,7 @@ Which one is my Mac? Open the Apple menu › About This Mac. "Chip: Apple M…" 
 2. Open Asterelle. Apple has not checked this app, so macOS says it was not opened. Click "Done", not "Move to Trash".
 3. Open System Settings › Privacy & Security, scroll to "Security" and click "Open Anyway" next to Asterelle. Enter your Mac password. From then on it opens normally.
 
-The Mac app is new. It was tried on an Intel Mac; the version for Apple chips has not been tried on a real Mac yet. Please tell us if it does not open.
+The version for Apple chips has not been tried on a real Mac yet. Please tell us if it does not open.
 
 To remove it, restart the Mac and move Asterelle to the Trash without opening it. Your research data is kept (`Asterelle` in your home folder and `~/Library/Application Support/Asterelle`).
 
@@ -63,7 +49,38 @@ sh install.sh
 
 On Ubuntu 24.04 the installer asks for your password once, to allow the app's sandbox. Asterelle is installed in `~/.local/share/asterelle-app` with a menu entry. To remove it, run `sh ~/.local/share/asterelle-app/uninstall.sh`. Your research data is kept.
 
-### Android (7.0 or newer)
+## Your first research
+
+You need a ChatGPT or Claude subscription, or a Google account for Antigravity. [Git](https://git-scm.com/downloads) is recommended: it keeps a record of every change to your research files.
+
+1. **Connect an AI.** Settings (the gear at the bottom left) › AI accounts › Add account. Under "Sign in with a subscription you have", choose yours. The app installs what it needs and opens the sign-in. An API key works too, and is billed apart from a subscription.
+2. **Make a research.** Press Research (the flask), then "New research project". Give it a name.
+3. **Ask.** Say what you want to know, what to compare it with and what you want back. You can close the window; the work goes on while the computer is on.
+4. **Look.** Map shows who did what and what came out of it, and can be searched and saved as a PDF or a picture. Results holds the figures and the conclusions. A conclusion that passed its review is adopted by the AI; read the report behind it, then adopt it yourself, hold it or withdraw it.
+
+By default the AI runs commands and edits files in the research folder without asking. To confirm each one, switch from Auto to Ask at the right of the message box.
+
+## Bring in research you already have
+
+In the menu (⋯) above the list of researches, choose "Import an existing research" and pick its folder. Asterelle copies the files you leave ticked and the AI conversations held in that folder; the original does not change. With the option to summarize the earlier research in stages on, an AI reads them and writes the past work on the map; the app first shows how many tokens that takes.
+
+## Phone and tablet
+
+### In the browser (iPhone, iPad, Android)
+
+No app to install. The computer with the research and the phone must be in the same [Tailscale](https://tailscale.com/download) network.
+
+1. Once per Tailscale network: press **Enable HTTPS** at the bottom of [its DNS page](https://login.tailscale.com/admin/dns). The computer's name then appears in the public certificate log; it still cannot be reached from outside your Tailscale.
+2. In the computer app: Settings › Connections › the phone icon beside the computer › Open in a browser. On Linux a command has to run once: press "Open the terminal", then Enter and the computer's password.
+3. Scan the QR with the phone's camera.
+
+To run the Linux command yourself on a server connected over SSH (if the app shows a different one, use that):
+
+```sh
+sudo tailscale serve --bg --https=43140 "unix:$HOME/.local/share/asterelle-research-host/browser.sock"
+```
+
+### The Android app (7.0 or newer)
 
 1. Download `Asterelle-Android.apk` on the phone.
 2. Open it and allow installs from this source when Android asks.
