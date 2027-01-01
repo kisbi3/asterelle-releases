@@ -56,7 +56,7 @@ You need a ChatGPT or Claude subscription, or a Google account for Antigravity. 
 1. **Connect an AI.** Settings (the gear at the bottom left) › AI accounts › Add account. Under "Sign in with a subscription you have", choose yours. The app installs what it needs and opens the sign-in. An API key works too, and is billed apart from a subscription.
 2. **Make a research.** Press Research (the flask), then "New research project". Give it a name.
 3. **Ask.** Say what you want to know, what to compare it with and what you want back. You can close the window; the work goes on while the computer is on.
-4. **Look.** Map shows who did what and what came out of it, and can be searched and saved as a PDF or a picture. Results holds the figures and the conclusions. A conclusion that passed its review is adopted by the AI; read the report behind it, then adopt it yourself, hold it or withdraw it.
+4. **Look.** Map shows what was asked and what is known now; press a question to see who did the work. It can be searched and saved as a PDF or a picture. Results holds the figures and the conclusions. A conclusion that passed its review is adopted by the AI; read the report behind it, then adopt it yourself, hold it or withdraw it.
 
 By default the AI runs commands and edits files in the research folder without asking. To confirm each one, switch from Auto to Ask at the right of the message box.
 
