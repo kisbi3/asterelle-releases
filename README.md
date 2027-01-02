@@ -1,10 +1,13 @@
-# Asterelle
+<h1 align="center"><img src="images/logo.png" alt="Asterelle" width="420"></h1>
 
-**[한국어 시작 안내](README.ko.md)**: 설치부터 첫 연구까지 그림과 함께 설명합니다.
+<p align="center"><b>AI와 함께 연구하는 앱입니다.</b> 질문을 하면 AI 연구원들이 계산하고, 다른 AI가 결론을 검토합니다.<br>
+<b>Research with AI on your own computer.</b> AI researchers do the work, another AI checks every conclusion, you decide.</p>
 
-Asterelle is a desktop app for running research with AI on your own computer. You ask a question; a lead AI divides the work among researchers, a reviewer checks each conclusion against its files, and you have the last word on every conclusion.
+<p align="center"><a href="#다운로드--download"><b>다운로드 · Download</b></a> &nbsp;·&nbsp; <a href="README.ko.md"><b>한국어 사용법</b></a> &nbsp;·&nbsp; <a href="#your-first-research">First research</a> &nbsp;·&nbsp; <a href="#phone-and-tablet">Phone</a></p>
 
-[Download](#다운로드--download) · [Your first research](#your-first-research) · [Bring in research you already have](#bring-in-research-you-already-have) · [Phone and tablet](#phone-and-tablet)
+![A conversation with the lead AI on the left; the figures and conclusions of the research on the right](images/5-results.png)
+
+*The screens show made-up examples. The app is in Korean and English.*
 
 ## 다운로드 · Download
 
@@ -36,7 +39,7 @@ Which one is my Mac? Open the Apple menu › About This Mac. "Chip: Apple M…" 
 2. Open Asterelle. Apple has not checked this app, so macOS says it was not opened. Click "Done", not "Move to Trash".
 3. Open System Settings › Privacy & Security, scroll to "Security" and click "Open Anyway" next to Asterelle. Enter your Mac password. From then on it opens normally.
 
-The version for Apple chips has not been tried on a real Mac yet. Please tell us if it does not open.
+Each new version is opened by a test on a Mac with an Apple chip, but nobody has used it there for long yet. Please tell us if something does not work.
 
 To remove it, restart the Mac and move Asterelle to the Trash without opening it. Your research data is kept (`Asterelle` in your home folder and `~/Library/Application Support/Asterelle`).
 
@@ -49,6 +52,33 @@ sh install.sh
 
 On Ubuntu 24.04 the installer asks for your password once, to allow the app's sandbox. Asterelle is installed in `~/.local/share/asterelle-app` with a menu entry. To remove it, run `sh ~/.local/share/asterelle-app/uninstall.sh`. Your research data is kept.
 
+## What it does
+
+| | |
+|---|---|
+| **Divides the work** | You talk with one lead AI. It gives each question to an AI researcher, who calculates, draws and reports. Several work at the same time, also while the window is closed. |
+| **Checks conclusions** | A fresh AI compares every conclusion with the files behind it before it counts. You can adopt, hold or withdraw any of them. |
+| **Keeps everything in your folder** | Code, figures and reports are ordinary files on your computer, and Git keeps their history. What an AI needs for its task is sent to the AI company you connected. |
+| **Uses the AI you already pay for** | ChatGPT, Claude, Google or Grok subscriptions, API keys, or a model on your own computer. |
+
+### See a whole research at a glance
+
+![The map: each question with its answer and a figure, from top to bottom](images/6-imported-map.png)
+
+The map shows each question, the answer and the figure behind it. Earlier research with its AI conversations can be brought in as well.
+
+### Make slides and documents from the results
+
+![Slides beside the conversation: small pictures of all slides, one slide large, and the notes below](images/7-slides.png)
+
+Ask the lead AI for slides. Change the words in place or ask the AI about the part you selected, present on the full screen, and save as PowerPoint or PDF. Markdown documents are saved as Word files with formulas you can edit there. Word and PowerPoint files you receive open in the app.
+
+### Fill in a form without touching its format
+
+![A thesis proposal form, empty on the left and filled in on the right; the table, fonts and logo are the same](images/8-form.png)
+
+Put a Word or PowerPoint form into the research and tell the AI what to write. It fills in a copy and leaves the form itself as it is: table, fonts, logo and every printed word. What it does not know stays empty, and it asks you. Signatures and consents are left to you. A long answer can make its row taller.
+
 ## Your first research
 
 You need a ChatGPT or Claude subscription, or a Google account for Antigravity. [Git](https://git-scm.com/downloads) is recommended: it keeps a record of every change to your research files.
@@ -57,6 +87,8 @@ You need a ChatGPT or Claude subscription, or a Google account for Antigravity. 
 2. **Make a research.** Press Research (the flask), then "New research project". Give it a name.
 3. **Ask.** Say what you want to know, what to compare it with and what you want back. You can close the window; the work goes on while the computer is on.
 4. **Look.** Map shows what was asked and what is known now; press a question to see who did the work. It can be searched and saved as a PDF or a picture. Results holds the figures and the conclusions. A conclusion that passed its review is adopted by the AI; read the report behind it, then adopt it yourself, hold it or withdraw it.
+
+**Good to know:** pin the researches you open often, copy a table or a figure out of an answer, and let a message be sent later, for example when a usage limit ends.
 
 By default the AI runs commands and edits files in the research folder without asking. To confirm each one, switch from Auto to Ask at the right of the message box.
 
